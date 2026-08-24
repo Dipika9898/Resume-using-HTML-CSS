@@ -3,61 +3,281 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Resume</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Dipika Sapkota - QA Engineer & Web Developer Resume</title>
+  <style>
+    :root {
+      --primary-color: #2c3e50;
+      --accent-color: #2980b9;
+      --text-color: #333333;
+      --light-bg: #f8f9fa;
+      --border-color: #e0e0e0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text-color);
+      background-color: #f4f7f6;
+      padding: 20px;
+    }
+
+    .resume {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--accent-color);
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      color: var(--primary-color);
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      color: #555;
+      margin: 5px 0;
+    }
+
+    header a {
+      color: var(--accent-color);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    header a:hover {
+      color: var(--primary-color);
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: var(--primary-color);
+      border-left: 4px solid var(--accent-color);
+      padding-left: 12px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .summary p {
+      text-align: justify;
+      color: #444;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .skill-category h3 {
+      font-size: 1rem;
+      color: var(--accent-color);
+      margin-bottom: 8px;
+    }
+
+    .skill-category ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .skill-category li {
+      background-color: var(--light-bg);
+      padding: 6px 12px;
+      margin-bottom: 6px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      border-left: 3px solid var(--accent-color);
+    }
+
+    .item {
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .item:last-child {
+      border-bottom: none;
+    }
+
+    .item h3 {
+      font-size: 1.1rem;
+      color: var(--primary-color);
+      margin-bottom: 5px;
+    }
+
+    .item .subtitle {
+      font-size: 0.95rem;
+      color: #666;
+      font-style: italic;
+      margin-bottom: 8px;
+    }
+
+    .item p {
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    .tag {
+      display: inline-block;
+      background-color: #e8f4f8;
+      color: var(--accent-color);
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      margin-right: 5px;
+      margin-top: 5px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .resume {
+        padding: 20px;
+      }
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="resume">
     <header>
       <h1>Dipika Sapkota</h1>
+      <p>Aspiring QA Engineer & Web Developer</p>
       <p>Email: dipikasapkota@gmail.com | Phone: +977 9861494782</p>
-      <p>LinkedIn: https://www.linkedin.com/in/dipika-sapkota-303287281/ | GitHub: https://github.com/Dipika9898?tab=repositories</p>
+      <p>
+        LinkedIn: <a href="https://www.linkedin.com/in/dipika-sapkota-303287281/" target="_blank">linkedin.com/in/dipika-sapkota</a> | 
+        GitHub: <a href="https://github.com/Dipika9898" target="_blank">github.com/Dipika9898</a>
+      </p>
     </header>
 
     <section class="summary">
       <h2>Professional Summary</h2>
       <p>
-       I am an IT student with a basic knowledge of React and web development. I am currently learning frontend development using React. I am looking for an internship where I can improve my skills and work on real projects. I enjoy building websites and want to learn more about creating strong and useful web applications in company which recognizes the value of hardwork and trusts me with responsibilities and challenges. 
+        Detail-oriented IT student and aspiring Quality Assurance Engineer with a strong foundation in web development and growing expertise in software testing. Proficient in <strong>QA Manual Testing</strong>, test automation using <strong>Selenium with Python</strong>, API testing with <strong>Postman</strong>, and performance testing with <strong>JMeter</strong>. Experienced in generating comprehensive, visually appealing test execution reports using <strong>Allure</strong>. My background in React and frontend development gives me a unique advantage in understanding the DOM, identifying UI/UX bugs, and collaborating effectively with development teams. Seeking a QA Internship or entry-level role to ensure software quality and contribute to building robust, bug-free applications.
       </p>
+    </section>
+
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3> QA & Testing</h3>
+          <ul>
+            <li>QA Manual Testing</li>
+            <li>Test Case & Scenario Design</li>
+            <li>Bug Tracking & Reporting</li>
+            <li>API Testing</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>Automation & Tools</h3>
+          <ul>
+            <li>Selenium WebDriver</li>
+            <li>Python (PyTest/Unittest)</li>
+            <li>Postman</li>
+            <li>Apache JMeter</li>
+            <li>Allure Reports</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>Web Development</h3>
+          <ul>
+            <li>HTML5 & CSS3</li>
+            <li>JavaScript & React</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>Version Control & Methods</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>Agile / Scrum Methodologies</li>
+            <li>JIRA </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects">
+      <h2>Projects</h2>
+      
+      <div class="item">
+        <h3>E-Commerce Website with QA Automation</h3>
+        <p class="subtitle">Frontend Development & Test Automation</p>
+        <p>Developed a fully functional e-commerce platform with product listing, cart, and checkout features. <strong>QA Enhancement:</strong> Designed comprehensive manual test cases and automated UI regression tests using <strong>Selenium with Python</strong>. Integrated <strong>Allure Reports</strong> to generate detailed, visual test execution summaries for stakeholders.</p>
+        <span class="tag">React</span>
+        <span class="tag">Selenium Python</span>
+        <span class="tag">Allure</span>
+      </div>
+
+      <div class="item">
+        <h3>API Testing Suite</h3>
+        <p class="subtitle">Quality Assurance</p>
+        <p>Utilized <strong>Postman</strong> to create, organize, and execute automated API test collections for a web application. Validated HTTP status codes, response times, JSON schemas, and implemented environment variables for seamless testing across dev, staging, and production environments.</p>
+        <span class="tag">Postman</span>
+        <span class="tag">API Testing</span>
+        <span class="tag">JSON</span>
+      </div>
+
+      <div class="item">
+        <h3>Performance Testing Analysis</h3>
+        <p class="subtitle">Quality Assurance</p>
+        <p>Conducted load and stress testing on a sample web application using <strong>Apache JMeter</strong>. Simulated concurrent user traffic to identify performance bottlenecks, analyzed server response times, and documented findings to improve application stability.</p>
+        <span class="tag">JMeter</span>
+        <span class="tag">Performance Testing</span>
+      </div>
+
+      <div class="item">
+        <h3>Personal Portfolio & Resume Website</h3>
+        <p class="subtitle">Frontend Development</p>
+        <p>Created a responsive, mobile-first personal resume website showcasing technical skills, projects, and contact information using modern HTML, CSS, and best practices for accessibility.</p>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">Responsive Design</span>
+      </div>
     </section>
 
     <section class="education">
       <h2>Education</h2>
       <div class="item">
-        <h3>Bachelor of Information Technology</h3>
-        <p>Lincoln University, 2022 – 2026</p>
-
-        
-        <h3>Capital College and Research Center</h3>
-        <p>NEB/+2, 2020</p>
-        <h3>Nava Jyoti Higher Secondary School</h3>
-        <p>SEE ,2019 </p>
+        <h3>Bachelor of Information Technology (BIT)</h3>
+        <p class="subtitle">Lincoln University | 2022 – 2026</p>
+        <p>Relevant Coursework: Software Engineering, Database Management, Web Technologies, Software Testing & Quality Assurance.</p>
       </div>
-    </section>
-
-   
-
-    <section class="skills">
-      <h2>Skills</h2>
-      <ul class="skill-list">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>React</li>
-        <li>Git, GitHub</li>
-        
-      </ul>
-   </section>
-
-    <section class="projects">
-      <h2>Projects</h2>
       <div class="item">
-        <h3>E-Commerce Website </h3>
-        <p>Developed a fully functional e-commerce platform with product listing, cart, and checkout.</p>
-        <h3>Amazon Clone |  </h3>
-        <p>Built an Amazon-like web application with product catalog and cart functionality.</p>
-        <h3>Resume </h3>
-        <p>Created a responsive personal resume website showcasing skills and projects.</p>
-        
+        <h3>NEB / +2 in Science</h3>
+        <p class="subtitle">Capital College and Research Center | 2019</p>
+      </div>
+      <div class="item">
+        <h3>Secondary Education Examination (SEE)</h3>
+        <p class="subtitle">Nava Jyoti Higher Secondary School | 2017</p>
       </div>
     </section>
   </div>
